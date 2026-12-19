@@ -8,8 +8,8 @@
 
 import Foundation
 
-public protocol BitFlags: OptionSet, Sendable {
-    associatedtype Bit: CaseIterable, RawRepresentable, CustomStringConvertible where Bit.RawValue == RawValue
+public protocol BitFlags: OptionSet, Sendable, Hashable {
+    associatedtype Bit: CaseIterable, RawRepresentable, CustomStringConvertible, Hashable where Bit.RawValue == RawValue
 
     associatedtype Element = Self
 

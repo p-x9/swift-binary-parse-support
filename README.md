@@ -73,7 +73,7 @@ This protocol is useful for binary parsing and memory-mapped structures, enablin
 
 ### BitFlags Protocol
 
-`BitFlags` is a protocol that combines `OptionSet` and `Sendable`, and introduces a strongly-typed `Bit` enumeration. This enables type-safe access to individual flags and convenient iteration over all possible bits.
+`BitFlags` is a protocol that combines `OptionSet`, `Sendable`, and `Hashable`, and introduces a strongly-typed, hashable `Bit` enumeration. This enables type-safe access to individual flags and convenient iteration over all possible bits.
 
 The `bits` property returns all enabled bits in the set.
 
