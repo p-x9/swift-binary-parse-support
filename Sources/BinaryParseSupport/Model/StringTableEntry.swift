@@ -8,7 +8,7 @@
 
 import Foundation
 
-public struct StringTableEntry: Codable, Equatable, Sendable {
+public struct StringTableEntry: Codable, Hashable, Sendable {
     public let string: String
     ///  Offset from the beginning of the string table
     public let offset: Int
